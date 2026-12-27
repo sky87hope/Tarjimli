@@ -1,0 +1,17 @@
+{
+  "name": "ترجملي - 타르짐리 요르단 암미야 번역기",
+  "short_name": "타르짐리",
+  "lang": "ko",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f8f6",
+  "theme_color": "#087e70",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
